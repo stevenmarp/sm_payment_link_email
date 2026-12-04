@@ -1,0 +1,89 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 02:30+0000\n"
+"PO-Revision-Date: 2026-12-04 02:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_payment_link_email
+#: model:mail.template,body_html:sm_payment_link_email.email_template_invoice_payment
+msgid ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Hello <t t-out=\"object.partner_id.name\"/>,</p>\n"
+"        <p>Please find your payment request for <strong t-out=\"object.name\"/>.</p>\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"/>\n"
+"        <p t-if=\"payment_link\">Amount to pay: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"/></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Pay Now</a></p>\n"
+"        <p>Please contact us if you have any questions.</p><p t-out=\"object.company_id.name\"/>\n"
+"        </div>"
+msgstr ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Halo <t t-out=\"object.partner_id.name\"/>,</p>\n"
+"        <p>Silakan temukan permintaan pembayaran Anda untuk <strong t-out=\"object.name\"/>.</p>\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"/>\n"
+"        <p t-if=\"payment_link\">Ajumlah yang harus dibayar: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"/></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Bayar Sekarang</a></p>\n"
+"        <p>Silakan hubungi kami jika Anda memiliki pertanyaan.</p><p t-out=\"object.company_id.name\"/>\n"
+"        </div>"
+
+#. module: sm_payment_link_email
+#: model:mail.template,body_html:sm_payment_link_email.email_template_sale_payment
+msgid ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Hello <t t-out=\"object.partner_invoice_id.name\"/>,</p>\n"
+"        <p>Please find your payment request for <strong t-out=\"object.name\"/>.</p>\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"/>\n"
+"        <p t-if=\"payment_link\">Amount to pay: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"/></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Pay Now</a></p>\n"
+"        <p>Please contact us if you have any questions.</p><p t-out=\"object.company_id.name\"/>\n"
+"        </div>"
+msgstr ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Halo <t t-out=\"object.partner_invoice_id.name\"/>,</p>\n"
+"        <p>Silakan temukan permintaan pembayaran Anda untuk <strong t-out=\"object.name\"/>.</p>\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"/>\n"
+"        <p t-if=\"payment_link\">Ajumlah yang harus dibayar: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"/></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Bayar Sekarang</a></p>\n"
+"        <p>Silakan hubungi kami jika Anda memiliki pertanyaan.</p><p t-out=\"object.company_id.name\"/>\n"
+"        </div>"
+
+#. module: sm_payment_link_email
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_bank_statement_line__sm_include_payment_link
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_move__sm_include_payment_link
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_sale_order__sm_include_payment_link
+msgid "Include Payment Link in Email"
+msgstr "Sertakan Tautan Pembayaran dalam Email"
+
+#. module: sm_payment_link_email
+#: model:mail.template,name:sm_payment_link_email.email_template_invoice_payment
+msgid "Invoice Payment Request"
+msgstr "Permintaan Pembayaran Faktur"
+
+#. module: sm_payment_link_email
+#: model:ir.model,name:sm_payment_link_email.model_account_move
+msgid "Journal Entry"
+msgstr "Entri Jurnal"
+
+#. module: sm_payment_link_email
+#: model:mail.template,subject:sm_payment_link_email.email_template_invoice_payment
+#: model:mail.template,subject:sm_payment_link_email.email_template_sale_payment
+msgid "Payment Request - {{ object.name }}"
+msgstr "Permintaan Pembayaran - {{ objek.nama }}"
+
+#. module: sm_payment_link_email
+#: model:ir.model,name:sm_payment_link_email.model_sale_order
+msgid "Sales Order"
+msgstr "Order Penjualan"
+
+#. module: sm_payment_link_email
+#: model:mail.template,name:sm_payment_link_email.email_template_sale_payment
+msgid "Sales Payment Request"
+msgstr "Permintaan Pembayaran Penjualan"
