@@ -1,0 +1,107 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 02:26+0000\n"
+"PO-Revision-Date: 2026-12-04 02:26+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_payment_link_email
+#: model:mail.template,body_html:sm_payment_link_email.email_template_invoice_payment
+msgid ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Hello <t t-out=\"object.partner_id.name\"></t>,</p>\n"
+"        <p>Please find your payment request for <strong t-out=\"object.name\"></strong>.</p>\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"></t>\n"
+"        <p t-if=\"payment_link\">Amount to pay: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"></strong></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Pay Now</a></p>\n"
+"        <p>Please contact us if you have any questions.</p><p t-out=\"object.company_id.name\"></p>\n"
+"        </div>"
+msgstr ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Merhaba <t t-out=\"object.partner_id.name\"></t>,</p>\n"
+"        <p>Lütfen <strong t-out=\"object.name\"></strong>.</p> için ödeme talebinizi bulun.\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"></t>\n"
+"        <p t-if=\"payment_link\">AÖdeme tutarı: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"></strong></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Hemen Ödeyin</a></p>\n"
+"        <p>Herhangi bir sorunuz varsa lütfen bizimle iletişime geçin.</p><p t-out=\"object.company_id.name\"></p>\n"
+"        </div>"
+
+#. module: sm_payment_link_email
+#: model:mail.template,body_html:sm_payment_link_email.email_template_sale_payment
+msgid ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Hello <t t-out=\"object.partner_invoice_id.name\"></t>,</p>\n"
+"        <p>Please find your payment request for <strong t-out=\"object.name\"></strong>.</p>\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"></t>\n"
+"        <p t-if=\"payment_link\">Amount to pay: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"></strong></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Pay Now</a></p>\n"
+"        <p>Please contact us if you have any questions.</p><p t-out=\"object.company_id.name\"></p>\n"
+"        </div>"
+msgstr ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Merhaba <t t-out=\"object.partner_invoice_id.name\"></t>,</p>\n"
+"        <p>Lütfen <strong t-out=\"object.name\"></strong>.</p> için ödeme talebinizi bulun.\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"></t>\n"
+"        <p t-if=\"payment_link\">AÖdeme tutarı: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"></strong></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Hemen Ödeyin</a></p>\n"
+"        <p>Herhangi bir sorunuz varsa lütfen bizimle iletişime geçin.</p><p t-out=\"object.company_id.name\"></p>\n"
+"        </div>"
+
+#. module: sm_payment_link_email
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_sale_order__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: sm_payment_link_email
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_move__id
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_sale_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_payment_link_email
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_bank_statement_line__sm_include_payment_link
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_move__sm_include_payment_link
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_sale_order__sm_include_payment_link
+msgid "Include Payment Link in Email"
+msgstr "Ödeme Bağlantısını E-postaya Ekle"
+
+#. module: sm_payment_link_email
+#: model:mail.template,name:sm_payment_link_email.email_template_invoice_payment
+msgid "Invoice Payment Request"
+msgstr "Fatura Ödeme Talebi"
+
+#. module: sm_payment_link_email
+#: model:ir.model,name:sm_payment_link_email.model_account_move
+msgid "Journal Entry"
+msgstr "Yevmiye Kaydı"
+
+#. module: sm_payment_link_email
+#: model:ir.module.module,shortdesc:base.module_sm_payment_link_email
+#: model:ir.module.module,summary:base.module_sm_payment_link_email
+msgid "Payment Link in Sales and Invoice Emails"
+msgstr "Satış ve Fatura E-postalarındaki Ödeme Bağlantısı"
+
+#. module: sm_payment_link_email
+#: model:mail.template,subject:sm_payment_link_email.email_template_invoice_payment
+#: model:mail.template,subject:sm_payment_link_email.email_template_sale_payment
+msgid "Payment Request - {{ object.name }}"
+msgstr "Ödeme Talebi - {{ object.name }}"
+
+#. module: sm_payment_link_email
+#: model:ir.model,name:sm_payment_link_email.model_sale_order
+msgid "Sales Order"
+msgstr "Satış Siparişi"
+
+#. module: sm_payment_link_email
+#: model:mail.template,name:sm_payment_link_email.email_template_sale_payment
+msgid "Sales Payment Request"
+msgstr "Satış Ödeme Talebi"

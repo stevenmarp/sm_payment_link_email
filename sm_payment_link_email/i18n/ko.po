@@ -1,0 +1,107 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 02:26+0000\n"
+"PO-Revision-Date: 2026-12-04 02:26+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_payment_link_email
+#: model:mail.template,body_html:sm_payment_link_email.email_template_invoice_payment
+msgid ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Hello <t t-out=\"object.partner_id.name\"></t>,</p>\n"
+"        <p>Please find your payment request for <strong t-out=\"object.name\"></strong>.</p>\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"></t>\n"
+"        <p t-if=\"payment_link\">Amount to pay: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"></strong></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Pay Now</a></p>\n"
+"        <p>Please contact us if you have any questions.</p><p t-out=\"object.company_id.name\"></p>\n"
+"        </div>"
+msgstr ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>안녕하세요 <t t-out=\"object.partner_id.name\"></t>,</p>\n"
+"        <p><strong t-out=\"object.name\"></strong>.</p>에 대한 지불 요청을 찾으십시오.\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"></t>\n"
+"        <p t-if=\"payment_link\">A지불 금액 : <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"></strong></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">지금 결제</a></p>\n"
+"        <p>질문이 있으시면 문의해 주세요.</p><p t-out=\"object.company_id.name\"></p>\n"
+"        </div>"
+
+#. module: sm_payment_link_email
+#: model:mail.template,body_html:sm_payment_link_email.email_template_sale_payment
+msgid ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>Hello <t t-out=\"object.partner_invoice_id.name\"></t>,</p>\n"
+"        <p>Please find your payment request for <strong t-out=\"object.name\"></strong>.</p>\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"></t>\n"
+"        <p t-if=\"payment_link\">Amount to pay: <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"></strong></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">Pay Now</a></p>\n"
+"        <p>Please contact us if you have any questions.</p><p t-out=\"object.company_id.name\"></p>\n"
+"        </div>"
+msgstr ""
+"<div style=\"font-family:Arial,sans-serif;font-size:14px;\">\n"
+"        <p>안녕하세요 <t t-out=\"object.partner_invoice_id.name\"></t>,</p>\n"
+"        <p><strong t-out=\"object.name\"></strong>.</p>에 대한 지불 요청을 찾으십시오.\n"
+"        <t t-set=\"payment_link\" t-value=\"object._sm_email_payment_link()\"></t>\n"
+"        <p t-if=\"payment_link\">A지불 금액 : <strong t-out=\"format_amount(object._get_default_payment_link_values()['amount'], object.currency_id)\"></strong></p>\n"
+"        <p t-if=\"payment_link\"><a t-att-href=\"payment_link\" style=\"display:inline-block;padding:12px 24px;background-color:#180E24;color:#ffffff;text-decoration:none;border-radius:6px;\">지금 결제</a></p>\n"
+"        <p>질문이 있으시면 문의해 주세요.</p><p t-out=\"object.company_id.name\"></p>\n"
+"        </div>"
+
+#. module: sm_payment_link_email
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_sale_order__display_name
+msgid "Display Name"
+msgstr "표시명"
+
+#. module: sm_payment_link_email
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_move__id
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_sale_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_payment_link_email
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_bank_statement_line__sm_include_payment_link
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_account_move__sm_include_payment_link
+#: model:ir.model.fields,field_description:sm_payment_link_email.field_sale_order__sm_include_payment_link
+msgid "Include Payment Link in Email"
+msgstr "이메일에 결제 링크 포함"
+
+#. module: sm_payment_link_email
+#: model:mail.template,name:sm_payment_link_email.email_template_invoice_payment
+msgid "Invoice Payment Request"
+msgstr "송장 지불 요청"
+
+#. module: sm_payment_link_email
+#: model:ir.model,name:sm_payment_link_email.model_account_move
+msgid "Journal Entry"
+msgstr "전표 입력"
+
+#. module: sm_payment_link_email
+#: model:ir.module.module,shortdesc:base.module_sm_payment_link_email
+#: model:ir.module.module,summary:base.module_sm_payment_link_email
+msgid "Payment Link in Sales and Invoice Emails"
+msgstr "판매 및 송장 이메일의 결제 링크"
+
+#. module: sm_payment_link_email
+#: model:mail.template,subject:sm_payment_link_email.email_template_invoice_payment
+#: model:mail.template,subject:sm_payment_link_email.email_template_sale_payment
+msgid "Payment Request - {{ object.name }}"
+msgstr "결제 요청 - {{ object.name }}"
+
+#. module: sm_payment_link_email
+#: model:ir.model,name:sm_payment_link_email.model_sale_order
+msgid "Sales Order"
+msgstr "판매 주문"
+
+#. module: sm_payment_link_email
+#: model:mail.template,name:sm_payment_link_email.email_template_sale_payment
+msgid "Sales Payment Request"
+msgstr "판매 지불 요청"
